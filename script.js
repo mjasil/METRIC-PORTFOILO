@@ -133,3 +133,56 @@ document.addEventListener('DOMContentLoaded', () => {
         observer.observe(statsSection);
     }
 });
+
+// 5. tsParticles Initialization
+if (typeof tsParticles !== 'undefined') {
+    tsParticles.load("tsparticles", {
+        fpsLimit: 60,
+        background: {
+            color: { value: "transparent" }
+        },
+        particles: {
+            color: { value: ["#00F0FF", "#7000FF"] },
+            links: {
+                color: "#ffffff",
+                distance: 150,
+                enable: true,
+                opacity: 0.1,
+                width: 1
+            },
+            move: {
+                enable: true,
+                speed: 1,
+                direction: "none",
+                random: false,
+                straight: false,
+                outModes: { default: "bounce" }
+            },
+            number: {
+                density: { enable: true, area: 800 },
+                value: 80
+            },
+            opacity: {
+                value: 0.5,
+                animation: { enable: true, minimumValue: 0.1, speed: 1, sync: false }
+            },
+            shape: { type: "circle" },
+            size: {
+                value: { min: 1, max: 3 },
+                animation: { enable: true, minimumValue: 0.1, speed: 2, sync: false }
+            }
+        },
+        interactivity: {
+            events: {
+                onHover: { enable: true, mode: "grab" },
+                onClick: { enable: true, mode: "push" },
+                resize: true
+            },
+            modes: {
+                grab: { distance: 140, links: { opacity: 0.5 } },
+                push: { quantity: 4 }
+            }
+        },
+        detectRetina: true
+    });
+}

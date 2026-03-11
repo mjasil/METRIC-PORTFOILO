@@ -5,10 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Portfolio of Metric, Web3 Community Moderator & Ambassador based in India.">
     <title>Metric | Web3 Community Moderator & Ambassador</title>
-    <!-- Modern Font: Inter and Poppins -->
+    <!-- Modern Font: Inter and Space Grotesk -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
     <!-- Font Awesome for Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <!-- Custom CSS -->
@@ -29,7 +29,8 @@
     </div>
 
     <!-- Background Effects -->
-    <div class="background-effects">
+    <div id="tsparticles" class="background-effects"></div>
+    <div class="background-glows">
         <div class="glow-orb orb-1"></div>
         <div class="glow-orb orb-2"></div>
         <div class="grid-overlay"></div>
@@ -48,8 +49,9 @@
                 <a href="#home" class="nav-link">Home</a>
                 <a href="#about" class="nav-link">About</a>
                 <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
                 <a href="#experience" class="nav-link">Experience</a>
-                <a href="#contact" class="nav-link">Contact</a>
+                <a href="#contact" class="nav-link btn-connect">Connect</a>
             </nav>
         </div>
     </header>
@@ -57,18 +59,25 @@
     <main>
         <!-- 1. Hero Section -->
         <section id="home" class="hero section reveal">
-            <div class="hero-content">
-                <div class="badge">Open for Roles</div>
-                <h1 class="hero-title">Web3 Community Moderator & <span class="gradient-text">Ambassador</span></h1>
-                <p class="hero-subtitle">
-                    Helping Web3 projects grow through strong communities, support, and engagement.
-                </p>
-                <p class="hero-description">
-                    Based in India with 4+ years experience in the crypto space and 1+ year hands-on Web3 experience working with communities and decentralized platforms.
-                </p>
-                <div class="hero-buttons">
-                    <a href="#contact" class="btn btn-primary">Contact Me <i class="fa-solid fa-arrow-right"></i></a>
-                    <a href="#contact" class="btn btn-secondary">View Socials <i class="fa-brands fa-discord"></i></a>
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="badge">Open for Roles</div>
+                    <h1 class="hero-title">Web3 Community Moderator & <br/><span class="gradient-text">Ambassador</span></h1>
+                    <p class="hero-subtitle">
+                        Helping Web3 projects grow through strong communities, support, and engagement.
+                    </p>
+                    <p class="hero-description">
+                        Based in India with 4+ years experience in the crypto space and 1+ year hands-on Web3 experience working with communities and decentralized platforms.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#contact" class="btn btn-primary">Contact Me <i class="fa-solid fa-arrow-right"></i></a>
+                        <a href="#contact" class="btn btn-secondary">View Socials <i class="fa-brands fa-discord"></i></a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="image-wrapper glass-card glowing-border">
+                        <img src="assets/profile.png" alt="Web3 Avatar">
+                    </div>
                 </div>
             </div>
         </section>
@@ -142,7 +151,64 @@
             </div>
         </section>
 
-        <!-- 4. Experience Section -->
+        <!-- 4. Projects Section -->
+        <section id="projects" class="projects section reveal">
+            <div class="container">
+                <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+                <div class="projects-grid">
+                    <div class="project-card glass-card">
+                        <div class="project-image">
+                            <img src="assets/project1.png" alt="DeFi Dashboard">
+                        </div>
+                        <div class="project-info">
+                            <h3>DeFi Dashboard</h3>
+                            <p>A comprehensive decentralized finance dashboard for portfolio tracking.</p>
+                            <div class="project-tags">
+                                <span>Web3</span><span>React</span><span>Solidity</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="btn btn-secondary btn-sm"><i class="fa-brands fa-github"></i> GitHub</a>
+                                <a href="#" class="btn btn-primary btn-sm">Live Demo <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card glass-card">
+                        <div class="project-image">
+                            <img src="assets/project2.png" alt="Web3 Community Hub">
+                        </div>
+                        <div class="project-info">
+                            <h3>Community Hub</h3>
+                            <p>A decentralized network visualizer and governance tracking platform.</p>
+                            <div class="project-tags">
+                                <span>Community</span><span>DAO</span><span>Ethers.js</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="btn btn-secondary btn-sm"><i class="fa-brands fa-github"></i> GitHub</a>
+                                <a href="#" class="btn btn-primary btn-sm">Live Demo <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card glass-card">
+                        <div class="project-image">
+                            <img src="assets/project3.png" alt="Smart Contract Vault">
+                        </div>
+                        <div class="project-info">
+                            <h3>Smart Contract Vault</h3>
+                            <p>A highly secure multi-signature wallet interface for Web3 assets.</p>
+                            <div class="project-tags">
+                                <span>Security</span><span>Auditing</span><span>Web3.js</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="btn btn-secondary btn-sm"><i class="fa-brands fa-github"></i> GitHub</a>
+                                <a href="#" class="btn btn-primary btn-sm">Live Demo <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Experience Section -->
         <section id="experience" class="experience section reveal">
             <div class="container">
                 <h2 class="section-title">Work <span class="gradient-text">Experience</span></h2>
@@ -249,6 +315,7 @@
     </footer>
 
     <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/tsparticles-slim@2.12.0/tsparticles.slim.bundle.min.js"></script>
     <script src="script.js"></script>
 </body>
 </html>
